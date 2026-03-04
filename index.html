@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Mathematics Assessment (Grades 7-10) - Part I</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Rapid Mathematics Assessment for Grades 7 to 10 (Part I)</h1>
+    </header>
+    
+    <section id="student-info">
+        <div class="input-group">
+            <label for="student-name">Full Name:</label>
+            <input type="text" id="student-name" placeholder="Enter your full name" required>
+        </div>
+        <div class="input-group">
+            <label for="student-section">Section:</label>
+            <input type="text" id="student-section" placeholder="e.g., 7-A" required>
+        </div>
+    </section>
+
+    <div class="main-layout">
+        
+        <aside id="reference-panel">
+            
+            <div id="assessment-meta">
+                <div class="timer">Time Remaining: <span id="time-left">50:00</span></div>
+                <div class="formula-box">
+                    <h3>Helpful Formulas</h3>
+                    <ul>
+                        <li>Perimeter of a triangle: $P = a + b + c$</li>
+                        <li>Area of a triangle: $A = \frac{1}{2} \times base \times height$</li>
+                        <li>Circumference of a circle: $C = 2\pi r$</li>
+                        <li>Area of a circle: $A = \pi r^2$</li>
+                        <li>Volume of a cylinder: $V = (\text{area of the base}) \times height$</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="box-container">
+                <h3>Box 1: Number Expressions</h3>
+                <div class="figure-content">
+                    <div class="math-box">
+                        <p>2 x 2 - 3 x 1</p>
+                        <p>3 x 3 - 4 x 2</p>
+                        <p>4 x 4 - 5 x 3</p>
+                        <p>5 x 5 - 6 x 4</p>
+                    </div>
+                </div>
+                <p class="caption">Refer to this box for Items 1 to 5.</p>
+            </div>
+
+            <div class="box-container" id="table1-reference">
+                <h3>Table 1</h3>
+                <table class="reference-table">
+                    <thead>
+                        <tr>
+                            <th>Exponential Form</th>
+                            <th>Expanded Form</th>
+                            <th>Power of 2</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2<sup>2</sup></td><td>2 &times; 2</td><td>4</td></tr>
+                        <tr><td>2<sup>3</sup></td><td>2 &times; 2 &times; 2</td><td>8</td></tr>
+                        <tr><td>2<sup>4</sup></td><td>2 &times; 2 &times; 2 &times; 2</td><td>16</td></tr>
+                        <tr><td>2<sup>5</sup></td><td>2 &times; 2 &times; 2 &times; 2 &times; 2</td><td>32</td></tr>
+                    </tbody>
+                </table>
+                <p class="caption">Use this information to answer Items 6 to 8.</p>
+            </div>
+            
+            <div class="box-container">
+                <h3>Figure 1: Absences vs. Grades</h3>
+                <div class="figure-content">
+                    <img src="figure1.png" alt="Scatter plot showing relationship between absences and academic grades" style="width: 100%; height: auto; border: 1px solid #ccc;">
+                </div>
+                <p class="caption">Refer to this graph for Items 12 to 14.</p>
+            </div>
+            
+            <div class="box-container" id="fig2-container">
+                <h3>Figure 2: Geometric Relationships</h3>
+                <div class="figure-content">
+                    <img src="figure2.png" alt="Geometric diagram for Items 15 and 16" style="width: 100%; height: auto; border: 2px solid #2c3e50;">
+                </div>
+                <p class="caption"><strong>Use Figure 2 to solve Items 15 and 16.</strong></p>
+            </div>
+        
+            <div class="box-container" id="table2-container">
+                <h3>Table 2: Participation of Grade 7 Students</h3>
+                <p class="caption">Malaya High School organized music and sports activities.</p>
+                <table class="reference-table" style="font-size: 0.9rem;">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Participated in sports activity</th>
+                            <th>Did not participate in sports activity</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Participated in music activity</strong></td>
+                            <td>18</td>
+                            <td>31</td>
+                            <td>49</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Did not participate in music activity</strong></td>
+                            <td>42</td>
+                            <td>19</td>
+                            <td>61</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td>60</td>
+                            <td>50</td>
+                            <td>110</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="caption" style="margin-top: 10px;"><strong>Use Table 2 to answer Items 17 to 20.</strong></p>
+            </div>
+            
+            <div class="box-container" id="figure3-container">
+                <div class="figure-content" style="text-align: center; background: #fff; padding: 10px;">
+                    <img src="figure3.png" alt="Geometric solid figure for Items 21-22" style="max-width: 100%; height: auto; border: 1px solid #ddd;">
+                </div>
+                <p class="caption"><strong>Refer to Figure 3 for Items 21 to 22.</strong></p>
+            </div>
+            
+            <div class="box-container" id="figure4-container">
+                <div class="figure-content">
+                    <img src="figure4.png" alt="Coordinate graph for Items 23 to 28" id="fig4-img" 
+                         style="width: 100%; height: auto; border: 1px solid #000; min-height: 250px; background: #eee;">
+                </div>
+                <p class="caption"><strong>Refer to the graph in Figure 4 for Items 23 to 28.</strong></p>
+            </div>
+
+        </aside>
+
+        <main id="quiz-container">
+            <form id="quiz-form">
+                <div id="questions"></div>
+                <button type="submit" id="submit-btn">Submit Assessment</button>
+            </form>
+        </main>
+        
+    </div>
+
+    <footer class="creator-footer">
+        <p>© 2026 <strong>APPgeroMetrics</strong></p>
+        <p class="brand">CREATOR: GERO VALENCIA</p>
+    </footer>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="zoomed-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
